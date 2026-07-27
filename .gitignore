@@ -1,0 +1,44 @@
+# Virtual Environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Models
+models/*.pkl
+models/*.joblib
+
+# Data
+data/interim/*
+data/processed/*
+
+# Keep folder structure
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Raw datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Raw datasets
+data/raw/*
+!data/raw/.gitkeep
