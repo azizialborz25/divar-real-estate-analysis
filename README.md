@@ -22,6 +22,16 @@ This project analyzes the Divar Real Estate dataset to understand the Iranian ho
 - Size: 1,000,000 advertisements
 - Features: 60
 
+The dataset is not included in this repository due to its size.
+
+Download it from the official Hugging Face repository:
+
+https://huggingface.co/datasets/divarofficial/real_estate_ads
+
+After downloading, place the CSV file in:
+
+data/raw/real_estate_ads.csv
+
 ---
 
 ## Project Structure
@@ -41,4 +51,14 @@ Phase 1 Completed
 
 Current Phase:
 
-Exploratory Data Analysis
+Exploratory Data Analysis 
+
+## Project Progress
+
+- Phase 1 — Project Setup ✅
+- Phase 2 — Exploratory Data Analysis ✅
+- Phase 3 — Data Cleaning (Next)
+- Phase 4 — Feature Engineering
+- Phase 5 — Modeling
+- Phase 6 — Evaluation
+- Phase 7 — Final Report

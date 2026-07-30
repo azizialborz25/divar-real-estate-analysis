@@ -1,0 +1,61 @@
+,missing_count,missing_percent,category
+rent_to_single,999981,100.0,Very High
+cost_per_extra_person,989759,98.98,Very High
+rent_price_on_special_days,989537,98.95,Very High
+rent_price_at_weekends,986449,98.64,Very High
+rent_price_on_regular_days,981932,98.19,Very High
+extra_person_capacity,975991,97.6,Very High
+property_type,972943,97.29,Very High
+has_sauna,971521,97.15,Very High
+has_jacuzzi,971272,97.13,Very High
+has_pool,970610,97.06,Very High
+regular_person_capacity,970130,97.01,Very High
+has_barbecue,968802,96.88,Very High
+has_security_guard,968688,96.87,Very High
+has_gas,966570,96.66,Very High
+has_electricity,966555,96.66,Very High
+has_water,966556,96.66,Very High
+has_business_deed,965321,96.53,Very High
+transformed_credit,927591,92.76,Very High
+transformed_rent,927591,92.76,Very High
+rent_type,896039,89.6,Very High
+land_size,813604,81.36,Very High
+deed_type,746542,74.65,High
+user_type,711118,71.11,High
+unit_per_floor,697717,69.77,High
+total_floors_count,695648,69.56,High
+building_direction,676077,67.61,High
+location_radius,660301,66.03,High
+has_cooling_system,649381,64.94,High
+transformable_rent,648752,64.88,High
+rent_value,648678,64.87,High
+transformable_credit,647915,64.79,High
+credit_value,647905,64.79,High
+transformable_price,647106,64.71,High
+rent_mode,647006,64.7,High
+credit_mode,647006,64.7,High
+rent_credit_transform,647015,64.7,High
+has_heating_system,631031,63.1,High
+has_warm_water_provider,620500,62.05,High
+floor_material,594016,59.4,High
+has_restroom,593087,59.31,High
+neighborhood_slug,562861,56.29,High
+has_balcony,493589,49.36,Medium
+is_rebuilt,470530,47.05,Medium
+floor,458252,45.83,Medium
+has_elevator,458251,45.83,Medium
+price_value,431654,43.17,Medium
+price_mode,426394,42.64,Medium
+location_latitude,344392,34.44,Medium
+location_longitude,344392,34.44,Medium
+has_warehouse,271845,27.18,Medium
+has_parking,271844,27.18,Medium
+construction_year,184172,18.42,Low
+rooms_count,154101,15.41,Low
+building_size,19606,1.96,Very Low
+title,54,0.01,Very Low
+city_slug,2,0.0,No Missing
+created_at_month,0,0.0,No Missing
+cat3_slug,1,0.0,No Missing
+description,0,0.0,No Missing
+cat2_slug,0,0.0,No Missing
