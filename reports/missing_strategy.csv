@@ -1,0 +1,6 @@
+feature,missing_strategy,reason
+building_size,Keep,Negligible missing
+rooms_count,Pending,Business dependent
+construction_year,Pending,Business dependent
+city_slug,Keep,Negligible missing
+neighborhood_slug,Keep,Missing is informative
