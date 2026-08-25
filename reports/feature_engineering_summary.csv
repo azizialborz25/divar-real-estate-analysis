@@ -1,0 +1,6 @@
+feature,source,status
+property_age,construction_year,Created
+has_rooms_info,rooms_count,Created
+has_construction_year,construction_year,Created
+log_building_size,building_size,Created
+city_listing_frequency,city_slug,Created

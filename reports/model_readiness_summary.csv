@@ -1,0 +1,8 @@
+item,value
+Target,price_value
+Target transformation,log1p(price_value)
+Rows with missing target,0
+Numeric features,"building_size, log_building_size, rooms_count_numeric, construction_year_clean, property_age, city_listing_frequency"
+Categorical features,"city_slug, neighborhood_slug, cat3_slug"
+Binary features,"has_rooms_info, has_construction_year, is_land"
+Leakage-sensitive features,city_listing_frequency

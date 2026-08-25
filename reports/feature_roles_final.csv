@@ -1,0 +1,15 @@
+feature,role
+building_size,numeric_feature
+log_building_size,numeric_feature
+rooms_count_numeric,numeric_feature
+construction_year_clean,numeric_feature
+property_age,numeric_feature
+has_rooms_info,binary_feature
+has_construction_year,binary_feature
+city_slug,categorical_feature
+neighborhood_slug,categorical_feature
+cat3_slug,categorical_feature
+is_land,binary_feature
+city_listing_frequency,numeric_feature
+price_value,raw_target
+log_price,model_target
